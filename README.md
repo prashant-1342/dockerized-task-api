@@ -85,7 +85,7 @@ Because all database queries live inside `taskRepository.js`, the storage layer 
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/task-api.git
+git clone https://github.com/prashant-1342/dockerized-task-api
 
 cd task-api
 ```
